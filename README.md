@@ -15,8 +15,8 @@
 <p>
   <a href="https://github.com/rosegold8/erp_upholstery/actions/workflows/pruebas.yml"><img src="https://img.shields.io/github/actions/workflow/status/rosegold8/erp_upholstery/pruebas.yml?branch=main&style=flat-square&logo=githubactions&logoColor=white&label=Pruebas%20CI" alt="Estado de pruebas CI" /></a>
   <a href="https://github.com/rosegold8/erp_upholstery/actions/workflows/instalador.yml"><img src="https://img.shields.io/github/actions/workflow/status/rosegold8/erp_upholstery/instalador.yml?style=flat-square&logo=windows11&logoColor=white&label=.EXE" alt="Estado del instalador Windows" /></a>
-  <a href="pyproject.toml"><img src="https://img.shields.io/badge/versi%C3%B3n-1.11.0-D6AA60?style=flat-square&logo=semanticrelease&logoColor=white&labelColor=1F242D" alt="Versión 1.11.0" /></a>
-  <a href="docs/LICENCIAS.md"><img src="https://img.shields.io/badge/licencia-100%25_software_libre-26633B?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="100% Software Libre" /></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Version-1.11.0-D6AA60?style=flat-square&logo=semanticrelease&logoColor=white&labelColor=1F242D" alt="Versión 1.11.0" /></a>
+  <a href="docs/LICENCIAS.md"><img src="https://img.shields.io/badge/License-Free_software-26633B?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="100% Software Libre" /></a>
 </p>
 
 <!-- Badges interactivas del stack y versiones exactas -->
