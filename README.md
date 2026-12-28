@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/logo-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/img/logo-light.svg">
-  <img src="docs/img/logo-light.svg" width="340" alt="Tapicerías Perales — ERP Artesanal">
+  <img src="docs/img/logo-light.svg" width="380" alt="Tapicerías Perales — ERP Artesanal">
 </picture>
 
 <p>
@@ -11,22 +11,43 @@
   <em>Sin cuotas mensuales. Sin nube obligatoria. Al céntimo con tu gestoría.</em>
 </p>
 
+<!-- Badges dinámicas de estado, CI y repositorio (clicables) -->
 <p>
-  <img src="https://img.shields.io/badge/versi%C3%B3n-1.11.0-D99B26?style=flat-square&labelColor=1F242D" alt="Versión 1.11.0" />
-  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&labelColor=1F242D" alt="Python 3.11+" />
-  <img src="https://img.shields.io/badge/UI-PySide6_(Qt6)-26633B?style=flat-square&labelColor=1F242D" alt="PySide6 Qt6" />
-  <img src="https://img.shields.io/badge/BD-MariaDB-C46D5E?style=flat-square&labelColor=1F242D" alt="MariaDB" />
-  <img src="https://img.shields.io/badge/pruebas-420_autom%C3%A1ticas-1F242D?style=flat-square&labelColor=8F6111" alt="420 pruebas automáticas" />
-  <img src="https://img.shields.io/badge/licencia-100%25_software_libre-1F242D?style=flat-square" alt="100% Software Libre" />
+  <a href="https://github.com/rosegold8/erp_upholstery/actions/workflows/pruebas.yml"><img src="https://img.shields.io/github/actions/workflow/status/rosegold8/erp_upholstery/pruebas.yml?branch=main&style=flat-square&logo=githubactions&logoColor=white&label=pruebas%20CI" alt="Estado de pruebas CI" /></a>
+  <a href="https://github.com/rosegold8/erp_upholstery/actions/workflows/instalador.yml"><img src="https://img.shields.io/github/actions/workflow/status/rosegold8/erp_upholstery/instalador.yml?style=flat-square&logo=windows11&logoColor=white&label=instalador%20Windows" alt="Estado del instalador Windows" /></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/versi%C3%B3n-1.11.0-D6AA60?style=flat-square&logo=semanticrelease&logoColor=white&labelColor=1F242D" alt="Versión 1.11.0" /></a>
+  <a href="https://github.com/rosegold8/erp_upholstery/commits/main"><img src="https://img.shields.io/github/last-commit/rosegold8/erp_upholstery?style=flat-square&logo=git&logoColor=white&label=%C3%BAltimo%20commit&color=7A2234" alt="Último commit" /></a>
+  <a href="https://github.com/rosegold8/erp_upholstery/stargazers"><img src="https://img.shields.io/github/stars/rosegold8/erp_upholstery?style=flat-square&logo=github&color=1F242D" alt="Estrellas en GitHub" /></a>
+  <a href="docs/LICENCIAS.md"><img src="https://img.shields.io/badge/licencia-100%25_software_libre-26633B?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="100% Software Libre" /></a>
+</p>
+
+<!-- Badges interactivas del stack y versiones exactas -->
+<p>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-%3E%3D3.11_(CI_3.13)-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python >=3.11" /></a>
+  <a href="requirements.txt"><img src="https://img.shields.io/badge/PySide6_(Qt)-%3E%3D6.7-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6 >=6.7" /></a>
+  <a href=".github/workflows/pruebas.yml"><img src="https://img.shields.io/badge/MariaDB-10.6_%E2%80%93_11.8-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB 10.6 - 11.8" /></a>
+  <a href="tests/"><img src="https://img.shields.io/badge/Pytest-%3E%3D8.0_%C2%B7_420_tests-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest 420 tests" /></a>
+  <a href="docs/ARQUITECTURA.md"><img src="https://img.shields.io/badge/Seguridad-AES--256--GCM_%2B_Argon2id-7A2234?style=flat-square&logo=letsencrypt&logoColor=white" alt="AES-256-GCM y Argon2id" /></a>
+  <a href="packaging/"><img src="https://img.shields.io/badge/Empaquetado-PyInstaller_%2B_NSIS-0078D4?style=flat-square&logo=windows&logoColor=white" alt="PyInstaller y NSIS" /></a>
+</p>
+
+<!-- Botones CTA principales -->
+<p>
+  <a href="#empezar-rápido"><img alt="Empezar rápido" src="https://img.shields.io/badge/Empezar_r%C3%A1pido-7A2234?style=for-the-badge&logo=rocket&logoColor=white" height="36" /></a>
+  <a href="https://github.com/rosegold8/erp_upholstery/actions/workflows/instalador.yml"><img alt="Descargar instalador" src="https://img.shields.io/badge/Instalador_Windows-D6AA60?style=for-the-badge&logo=windows11&logoColor=1F242D" height="36" /></a>
+  <a href="docs/ARQUITECTURA.md"><img alt="Arquitectura" src="https://img.shields.io/badge/Arquitectura-1F242D?style=for-the-badge&logo=diagramsdotnet&logoColor=white" height="36" /></a>
+  <a href="docs/proyecto/ESTADO.md"><img alt="Hoja de ruta 2.0" src="https://img.shields.io/badge/Hoja_de_ruta_2.0-26633B?style=for-the-badge&logo=roadmapdotsh&logoColor=white" height="36" /></a>
 </p>
 
 <p>
-  <a href="#empezar-rápido">Empezar rápido</a> &middot;
-  <a href="#antes-y-después">Antes y después</a> &middot;
-  <a href="#qué-incluye">Qué incluye</a> &middot;
-  <a href="#historia-y-hoja-de-ruta">Historia y roadmap</a> &middot;
-  <a href="#ingeniería-bajo-el-capó">Ingeniería</a> &middot;
-  <a href="#preguntas-frecuentes">FAQ</a>
+  <sub>
+    <a href="#antes-y-después">Antes y después</a> &middot;
+    <a href="#cómo-funciona-explicado-sin-tecnicismos">Cómo funciona</a> &middot;
+    <a href="#qué-incluye">20 módulos</a> &middot;
+    <a href="#historia-y-hoja-de-ruta">Historia y roadmap</a> &middot;
+    <a href="#ingeniería-bajo-el-capó">Ingeniería</a> &middot;
+    <a href="#preguntas-frecuentes">FAQ</a>
+  </sub>
 </p>
 
 <br />
